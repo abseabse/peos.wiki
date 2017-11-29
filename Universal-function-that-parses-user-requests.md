@@ -1,0 +1,1 @@
+Need a universal function, that parses user requests and pass the string to a specialized inner function (depending on commands, mentioned in the user string).

@@ -1,5 +1,5 @@
 ### Spelling
-> tasker quit
+`tasker quit`
 
 ### Action
 Tasker asks are you sure to quit and if you confirm does it.

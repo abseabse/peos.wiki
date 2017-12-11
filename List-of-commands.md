@@ -1,9 +1,9 @@
 # List of commands
-## quit
-## add a note
-## change the note
-## see all notes with the tag (group of tags)
-## see all tags
-## delete the note (notes)
-## undo
-## export to .txt file
+1. quit
+1. add a note
+1. change the note
+1. see all notes with the tag (group of tags)
+1. see all tags
+1. delete the note (notes)
+1. undo
+1. export to .txt file

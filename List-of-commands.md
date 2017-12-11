@@ -1,6 +1,6 @@
 # List of commands
 1. [quit](https://github.com/abseabse/peos/wiki/Quit)
-1. add a note
+1. [add a note](https://github.com/abseabse/peos/wiki/Add-a-note)
 1. change the note
 1. see all notes with the tag (group of tags)
 1. see all tags

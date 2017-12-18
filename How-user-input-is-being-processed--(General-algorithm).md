@@ -5,6 +5,7 @@ The only check is this:
 1. Input is not empty. More specifically, it passes regex check: any symbols (before hash symbols) + any number of whitespaces + hash symbol + any number of whitespaces + any symbols (after).
 This check should be just enough to proof disassembling of input (the next check) will produce at least some results (and not crash).
 # Step 2: String disassembling
+1. Check the input string (TODO [#7](https://github.com/abseabse/peos/issues/8))
 1. Split input string into 2 parts with hash symbol as a delimiter;
 1. The first word in the first part becomes a beginning;
 1. The second word in the first part becomes a command word;

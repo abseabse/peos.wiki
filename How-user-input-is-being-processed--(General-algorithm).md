@@ -18,4 +18,5 @@ This special function should include:
 1. Navigating through dictionary of commands available to define one (exactly one), that is appropriate;
 1. Launching the function associated with this command (mentioned as value for key, in Python terms).
 # Step 4: Command execution
-(to write)
+1. Specific check if input is correct (the function can be implemented);
+1. Command execution.

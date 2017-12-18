@@ -4,7 +4,7 @@ Each function should perform a check if it gets a proper input, and that check s
 The only check (Implemented in [#6](https://github.com/abseabse/peos/issues/6)) is this:
 1. Input is not empty. More specifically, it passes regex check: any symbols (before hash symbols) + any number of whitespaces + hash symbol + any number of whitespaces + any symbols (after).
 This check should be just enough to proof disassembling of input (the next check) will produce at least some results (and not crash).
-(That check in not ideal as there should be commands without hash symbols, but when I start implementing it I’ll make check more sophisticated).
+(That check in not ideal as there should be commands without hash symbols, but when I start implementing it I’ll make check more sophisticated) (TODO in [#7](https://github.com/abseabse/peos/issues/7))
 # Step 2: String disassembling
 1. Split input string into 2 parts with hash symbol as a delimiter;
 1. The first word in the first part becomes a beginning;

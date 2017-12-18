@@ -1,7 +1,7 @@
 # Idea
 Each function should perform a check if it gets a proper input, and that check should be just enough to return correct result. For example, function, which disassemble string (on stage 2), should not perform the check if the output (dictionary, which goes to the specific functions of the level below) is correct (function below do not raise an error).
 # Step 1: Initial input check
-The only check I’ll implement in the not so distant future [#6](https://github.com/abseabse/peos/issues/6) is this:
+The only check (I’ll implement in the not so distant future [#6](https://github.com/abseabse/peos/issues/6)) is this:
 1. Input is not empty. More specifically, it passes regex check: any symbols (before hash symbols) + any number of whitespaces + hash symbol + any number of whitespaces + any symbols (after).
 This check should be just enough to proof disassembling of input (the next check) will produce at least some results (and not crash).
 (That check in not ideal as there should be commands without hash symbols, but when I start implementing it I’ll make check more sophisticated).

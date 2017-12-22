@@ -11,12 +11,14 @@ This check should be just enough to proof disassembling of input (the next check
 1. The second word in the first part becomes a command word;
 1. Trailing part is converted to a list of tags.
 At the end, we should have a dictionary, which is passed to the next step – Command choice.
-# Step 3: Command choice
+# Step 3: Command check
+This nonscecific function takes the dictionary from the previous step and checks if this dictionary can be passed to the next step.
+# Step 4: Command choice
 This special function should include:
 1. General check if input is correct (can be procecced by this function);
 1. Defining the first word (user command);
 1. Navigating through dictionary of commands available to define one (exactly one), that is appropriate;
 1. Launching the function associated with this command (mentioned as value for key, in Python terms).
-# Step 4: Command execution
+# Step 5: Command execution
 1. Specific check if input is correct (the function can be implemented);
 1. Command execution.

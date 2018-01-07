@@ -1,5 +1,5 @@
 ### Spelling
-`tasker # <tag1>, <tag2>, <tag3>`
+`tasker get # <tag1>, <tag2>, <tag3>`
 
 ### Action
 Returns formatted text with all the notes, that have all the tags entered.

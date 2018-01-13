@@ -10,7 +10,9 @@ Example 2: `tasker ch 1 ch foo # Friday`. The text of the first note will be cha
 
 Example 3: `tasker ch 1 ch foo #`. The text of the first note will be changed (see example 1). As we have entered a tag, note will have no tags at all.
 
-Example 4: `tasker ch 1 # Friday`. The text of the first note will not be changed. But all current tags for that note will be removed and a new tag - Friday - will be connected.
+Example 4: `tasker ch 1 #`. The text of the first note will not be changed. All the tags will be removed from the note.
+
+Example 5: `tasker ch 1 # Friday`. The text of the first note will not be changed. All the tags will be removed from the note and a new tag - Friday - will be applied.
 
 ### Future
 Maybe, it's reasonable to implement more universal command, that allow to change

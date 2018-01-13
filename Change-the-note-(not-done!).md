@@ -1,5 +1,5 @@
 ### Spelling
-`tasker ch <ID_note> ch <new_text> # [tag1], [tag2], ..., [tag]`
+`tasker ch <ID_note> [ch <new_text>] # [tag1], [tag2], ..., [tag]`
 
 ### Action
 Changes the text and tags for a note. Note should be specified by ID. If no tag specified, tags will not be changed. But if there is a hash symbol (and no tags entered) all the existing tags will be removed from note.
@@ -9,6 +9,8 @@ Example 1: `tasker ch 1 ch foo`. The text of the first note (as we provided ID) 
 Example 2: `tasker ch 1 ch foo # Friday`. The text of the first note will be changed (see example 1). As we have entered a tag, note will have only one tag - Friday.
 
 Example 3: `tasker ch 1 ch foo #`. The text of the first note will be changed (see example 1). As we have entered a tag, note will have no tags at all.
+
+Example 4: `tasker ch 1 # Friday`. The text of the first note will not be changed. But all current tags for that note will be removed and a new tag - Friday - will be connected.
 
 ### Future
 Maybe, it's reasonable to implement more universal command, that allow to change

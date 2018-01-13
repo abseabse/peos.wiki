@@ -1,14 +1,14 @@
 ### Spelling
-`tasker ch <ID_note1> ch <note2> # <tag1>, <tag2>, ..., <tagN>`
+`tasker ch <ID_note> ch <new_text> # [tag1], [tag2], ..., [tag]`
 
 ### Action
-If existing note was specified as a string, tasker will seek all the notes, 
-that starts with that combination of symbols an all the notes will be changed.
+Changes the text and tags for a note. Note should be specified by ID. If no tag specified, tags will not be changed. But if there is a hash symbol (and no tags entered) all the existing tags will be removed from note.
 
-Example: `tasker ch problem # soon`. all the notes that contains word "problem" now have the tag "soon"
+Example 1: `tasker ch 1 ch foo`. The text of the first note (as we provided ID) will be changed to new text entered. As we do not enter tags, tags of the note will not be changed.
 
-note1 should be specified by ID. In that case system will seek all the notes,
-trying to find the exactly correct note_id and chance only that note.
+Example 2: `tasker ch 1 ch foo # Friday`. The text of the first note will be changed (see example 1). As we have entered a tag, note will have only one tag - Friday.
+
+Example 3: `tasker ch 1 ch foo #`. The text of the first note will be changed (see example 1). As we have entered a tag, note will have no tags at all.
 
 ### Future
 Maybe, it's reasonable to implement more universal command, that allow to change

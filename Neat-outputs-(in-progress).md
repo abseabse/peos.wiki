@@ -18,13 +18,16 @@ If there is no such a file, system will use default parameters from code.
 1. List of lists. First list contains column names, other lists contains rows of values.
 
 # Procedure (in case of a dictionary)
-Step 0: Define minimal width of each column - the longest key and the longest value.
-Step 1: Define normal width of each column
-Step 1.0: Define profane width for each column (of the two) 
+## Step 0: Define minimal width of each column
+the longest key and the longest value.
+## Step 1: Define normal width of each column
+### Step 1.0: Define profane width for each column (of the two) 
 If number is lesser than Max column width, use the number, otherwise use Max column width.
-Step 1.1: Define actual width for both columns
+### Step 1.1: Define actual width for both columns
 If normal length + column interval <= Max overall width -- use profane width as actual width.
-Else try for each
+Else take the widest column and shorten it in such a way, that Max overall width is fulfilled.
+## Step 2: Print rows
+(TODO write the algorithm)
 
 # Procedure (in case of list)
 (TODO write the procedure. Currently implementing the first variant).

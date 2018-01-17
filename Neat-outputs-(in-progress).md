@@ -25,7 +25,7 @@ the longest key and the longest value.
 If number is lesser than Max column width, use the number, otherwise use Max column width.
 ### Step 1.1: Define actual width for both columns
 If normal length + column interval <= Max overall width -- use profane width as actual width.
-Else take the widest column and shorten it in such a way, that Max overall width is fulfilled.
+Else take the widest column and shorten it in such a way, that Max overall width constraint is fulfilled.
 ## Step 2: Print rows
 (TODO write the algorithm)
 
